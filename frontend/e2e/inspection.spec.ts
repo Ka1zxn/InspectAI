@@ -126,7 +126,7 @@ test("mobile layout and invalid image and result errors", async ({ page }) => {
 test("run the exported trained Bottle model offline in Brave", async ({
   page,
 }) => {
-  test.setTimeout(180000);
+  test.setTimeout(360000);
   await page.goto("/");
   const popup = async () => {
     await page.getByRole("button", { name: "API", exact: true }).click();
@@ -151,6 +151,20 @@ test("run the exported trained Bottle model offline in Brave", async ({
   await expect(
     page.getByText("Saved Bottle model 487218b9475041c6-v1"),
   ).toBeVisible();
+  for (const [label, decision] of [
+    ["Intact rim", "Within normal range"],
+    ["Broken rim", "Anomaly detected"],
+    ["Small break", /Within normal range|Anomaly detected/],
+    ["Contamination", /Within normal range|Anomaly detected/],
+  ] as const) {
+    await page.getByRole("button", { name: label, exact: true }).click();
+    await expect(page.locator("#name")).toHaveText(label);
+    await expect
+      .poll(async () => await page.locator("#decision").textContent(), {
+        timeout: 150000,
+      })
+      .toMatch(typeof decision === "string" ? new RegExp("^" + decision + "$") : decision);
+  }
   const image = async (color: string) => {
     const base64 = await page.evaluate((fill) => {
       const canvas = document.createElement("canvas");

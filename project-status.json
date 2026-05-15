@@ -14,7 +14,7 @@
     "training": "user-reported Colab Bottle checkpoint saved to Drive",
     "docker": "config_parse_only",
     "ci": "publication snapshot hosted execution pending",
-    "publication_snapshot": "Model graph included and checksum verified. Dataset images and local inspection records excluded. Browser test now uses synthetic inputs; snapshot browser run pending.",
+    "publication_snapshot": "Model graph checksum verified. Four MVTec Bottle examples included with attribution and license. Local inspection records excluded. Browser checks cover bundled examples and synthetic uploads.",
     "test": "21 pytest and 3 headless Brave browser tests passed",
     "evaluation_import": "Imported full Bottle evaluation. Version 487218b9475041c6-v1; smoke false; confusion [[20,0],[0,63]].",
     "hosted_model": "No hosted model endpoint. The API choice explains this.",
