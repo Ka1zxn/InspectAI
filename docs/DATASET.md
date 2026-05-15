@@ -1,0 +1,3 @@
+# MVTec AD
+
+The official dataset contains 15 categories, normal training images, mixed test images and pixel masks. The Colab helper first tries the category archive endpoint. If MVTec returns HTTP 403, use the official MVTec AD page's download form to obtain the selected category archive, then choose its `.tar.xz` or `.txz` file when Colab prompts. Both the full archive and a category archive are supported; the helper extracts only the selected category, checksums the archive, validates image and mask paths, and caches it in Drive. Do not use third-party mirrors or bypass MVTec's access process. The local app stores no dataset. MVTec releases the data under CC BY-NC-SA 4.0 and prohibits commercial use. Consult its current terms before use.

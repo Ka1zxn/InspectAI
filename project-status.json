@@ -1,0 +1,27 @@
+{
+  "checkpoint": "Verified offline trained Bottle PatchCore browser bundle",
+  "InspectAI": {
+    "tests": "20 pytest; Ruff, ESLint, strict TypeScript/Vite; 3 headless Brave tests passed including trained model normal and defect.",
+    "ruff": "backend src tests passed",
+    "compile": "verified_backend_main_and_api_tests",
+    "frontend_build": "strict TypeScript, ESLint and Vite passed",
+    "notebooks": "13 stage notebooks parse and compile, inference handoff tested with stubs",
+    "source_zip": "47 entries verified byte for byte, SHA-256 dd767e43e7797b8dd1c3848809be6e37589081bba4ec2ea805ee79d49949244c",
+    "api_start": "health and ready passed on 8002",
+    "frontend_live": "5174 and Vite API proxy returned HTTP 200",
+    "browser": "Headless Brave performed real offline local-model inference with all external network requests blocked.",
+    "dataset": "official Bottle archive uploaded in Colab per user screenshots",
+    "training": "user-reported Colab Bottle checkpoint saved to Drive",
+    "docker": "config_parse_only",
+    "ci": "publication snapshot hosted execution pending",
+    "publication_snapshot": "Model graph included and checksum verified. Dataset images and local inspection records excluded. Browser test now uses synthetic inputs; snapshot browser run pending.",
+    "test": "21 pytest and 3 headless Brave browser tests passed",
+    "evaluation_import": "Imported full Bottle evaluation. Version 487218b9475041c6-v1; smoke false; confusion [[20,0],[0,63]].",
+    "hosted_model": "No hosted model endpoint. The API choice explains this.",
+    "portable_model": "Included graph checksum verified against uploaded offline bundle.",
+    "hosting": "API button explains no hosted model. None configured.",
+    "inference": "Actual offline PatchCore browser CPU verified with MVTec normal and defect examples; external requests blocked.",
+    "evaluation": "Imported full Bottle report for version 487218b9475041c6-v1.",
+    "checks": "20 pytest, Ruff, ESLint, TypeScript, Vite build, 3 headless Brave tests."
+  }
+}

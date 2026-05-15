@@ -1,0 +1,3 @@
+-r local.txt
+# Optional multi-worker ASGI deployment on Linux
+uvicorn[standard]>=0.38,<1

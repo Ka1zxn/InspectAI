@@ -1,0 +1,8 @@
+# Use the matched CUDA torch + torchvision supplied by Colab
+numpy>=1.26,<3
+scipy>=1.12,<2
+pillow>=10.3,<14
+pydantic>=2.10,<3
+opencv-python-headless>=4.9,<5
+tqdm>=4.66
+psutil>=5.9

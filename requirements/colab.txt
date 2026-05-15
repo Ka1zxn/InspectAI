@@ -1,0 +1,6 @@
+-r inference.txt
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+pandas>=2,<4
+mlflow>=3.5,<4

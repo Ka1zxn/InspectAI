@@ -1,0 +1,1 @@
+Serve this directory through the InspectAI web server. Open http://127.0.0.1:5174/trained-model/InspectAI.html after starting the web service. The model runs locally in the browser CPU. Select an aligned top-down Bottle PNG or JPEG. Dataset images are not bundled. See NOTICE.md for provenance and terms.
