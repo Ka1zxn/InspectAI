@@ -2,6 +2,16 @@
 
 InspectAI prepares inspection requests locally, scores them in Google Colab and displays the returned evidence. A pending inspection has no decision. The API runs without PyTorch. The local test suite uses generated images and fixture ZIPs. A separate bottle run was reported by the user in Colab.
 
+## Languages and technologies
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, HTML, CSS, PowerShell |
+| Machine learning | PyTorch and TorchVision in Colab, ONNX Runtime Web for local inference |
+| Backend | FastAPI, Pydantic, SQLAlchemy, SQLite |
+| Frontend | React, Vite, Lucide |
+| Testing and delivery | pytest, Playwright, Ruff, ESLint, Docker Compose, GitHub Actions |
+
 ## Install and check
 
 Use Python 3.12 with uv and Node 22.13+ or a compatible newer Node release. From InspectAI in PowerShell run the following commands.
