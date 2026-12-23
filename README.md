@@ -2,6 +2,12 @@
 
 InspectAI prepares inspection requests locally, scores them in Google Colab and displays the returned evidence. A pending inspection has no decision. The API runs without PyTorch. The local test suite uses generated images and fixture ZIPs. A separate bottle run was reported by the user in Colab.
 
+## Bottle inspection preview
+
+![InspectAI offline browser demo showing a detected bottle anomaly and the saved Colab evaluation](docs/screenshots/bottle-inspection.png)
+
+The browser scores the image locally and displays the saved evaluation from the Bottle Colab run. Image from [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) by Bergmann, Fauser, Sattlegger and Steger, © 2019 MVTec Software GmbH, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See the [model and image notice](frontend/public/trained-model/NOTICE.md) and [evaluation report](docs/BOTTLE_COLAB_RUN.md).
+
 ## Languages and technologies
 
 | Area | Technologies |
